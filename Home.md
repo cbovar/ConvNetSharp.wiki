@@ -1,2 +1,2 @@
-# ConvNetSharp Documentation
+# ConvNetSharp Wiki
 
