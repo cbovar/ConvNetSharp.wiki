@@ -1,5 +1,3 @@
-# About ConvNetSharp
-
 ConvNetSharp can be used to train and evaluate convolutional neural networks (CNN) in .Net.
 
 ConvNetSharp started initially as C# port of ConvNetJS. This port was done for _learning_ purposes but new features were eventually added:
