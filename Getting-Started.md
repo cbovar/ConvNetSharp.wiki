@@ -11,7 +11,7 @@ The **_Shape_** specifies the size of each Volume's dimensions.
 **_Shape_** have this format: [Width, Height, Class, Batch Size]  
 
 e.g.  
-A volume used to store 10 640 x 480 color images would be: [640, 480, 3, 10]. The third dimension is 3 to store each RGB channels.
-A volume used to store the classification (among 20 categories) of 1048 items would be: [1, 1, 20, 1048]  
+A **_Volume_** used to store 10 640 x 480 color images would be: [640, 480, 3, 10]. The third dimension is 3 to store each RGB channels.
+A **_Volume_** used to store the classification (among 20 categories) of 1048 items would be: [1, 1, 20, 1048]  
 
 ### How to create a Volume
