@@ -32,6 +32,8 @@ BuilderInstance<float>.Volume = new ConvNetSharp.Volume.GPU.Single.VolumeBuilder
 BuilderInstance<double>.Volume = new ConvNetSharp.Volume.GPU.Double.VolumeBuilder();
 ```
  
+### Volume creation
+
 ```C#
 // CPU
 var volume1 = BuilderInstance<double>.Volume.From(new[] { 1.0, 2.0, 3.0, 4.0 }, new Shape(2, 2, 1, 1))
