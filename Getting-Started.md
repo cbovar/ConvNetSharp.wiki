@@ -36,9 +36,11 @@ BuilderInstance<double>.Volume = new ConvNetSharp.Volume.GPU.Double.VolumeBuilde
 
 ```C#
 // CPU
-var volume1 = BuilderInstance<double>.Volume.From(new[] { 1.0, 2.0, 3.0, 4.0 }, new Shape(2, 2, 1, 1))
+var volume1 = BuilderInstance<double>.Volume.From(new[] { 1.0, 2.0, 3.0, 4.0 },
+                                                  new Shape(2, 2, 1, 1))
 
 // GPU
 BuilderInstance<double>.Volume = new ConvNetSharp.Volume.GPU.Double.VolumeBuilder();
-var volume2 = BuilderInstance<double>.Volume.From(new[] { 1.0, 2.0, 3.0, 4.0 }, new Shape(2, 2, 1, 1))
+var volume2 = BuilderInstance<double>.Volume.From(new[] { 1.0, 2.0, 3.0, 4.0 },
+                                                  new Shape(2, 2, 1, 1))
 ```
