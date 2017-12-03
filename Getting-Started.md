@@ -23,7 +23,7 @@ Volume data can be float or double. Volumes are generic to handle different data
 ### CPU/GPU
 Volume data can be stored on the host memory or on the GPU.  
 
-`BuilderInstance<T>.Volume` singleton is used to access a volume builder. This singleton is used globaly to create new volumes. It is be default set to the CPU (host memory).  
+`BuilderInstance<T>.Volume` singleton is used to access a volume builder. This singleton is used globaly to create new volumes. It is be default set to the CPU (allocated on host memory).  
 
 You can set it to the GPU version at the beginning of your program this way:  
 ```C#
