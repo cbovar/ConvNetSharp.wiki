@@ -17,7 +17,7 @@ A volume used to store the classification (among 20 categories) of 1048 items wo
 
 ## How to create a Volume
 
-### single/double precision
+### Single/double precision
 Volume data can be float or double. Volumes are generic to handle different data types.  
 
 ### CPU/GPU
