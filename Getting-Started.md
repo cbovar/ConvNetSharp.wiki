@@ -7,7 +7,7 @@ A volume is a 4-dimensions matrix (It is often called tensor in other libraries)
 A volume is defined by a type (float/double) and a **_Shape_**.  
 
 ### Shape
-The shape specifies the size of each Volume's dimensions.  
+The shape specifies the size of each volume's dimensions.  
 shape have this format: [Width, Height, Class, Batch Size]  
 
 ![](https://user-images.githubusercontent.com/5098385/28248428-3716f330-6a77-11e7-820e-caf995326741.png)
