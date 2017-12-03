@@ -8,7 +8,7 @@ A volume is defined by a type (float/double) and a shape.
 
 ### Shape
 The shape specifies the size of each volume's dimensions.  
-shape have this format: [Width, Height, Class, Batch Size]  
+Shapes have this format: [Width, Height, Class, Batch Size]  
 
 ![](https://user-images.githubusercontent.com/5098385/28248428-3716f330-6a77-11e7-820e-caf995326741.png)
 ![](https://user-images.githubusercontent.com/5098385/28248467-9eef5268-6a77-11e7-8c50-91153054031d.png)
