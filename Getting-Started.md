@@ -4,7 +4,7 @@ Neural networks created by **ConvNetSharp** use objects called **_Volume_** as i
 
 ### Volume
 A volume is a 4-dimensions matrix (It is often called tensor in other libraries).  
-A volume is defined by a type (float/double) and a **_Shape_**.  
+A volume is defined by a type (float/double) and a shape.  
 
 ### Shape
 The shape specifies the size of each volume's dimensions.  
